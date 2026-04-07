@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router';
 import BlogPost from '../blogpost/blogpost';
-import './blogpost.css'
+
 
 function PostList({posts}) {
 
