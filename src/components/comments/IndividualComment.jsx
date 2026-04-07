@@ -1,4 +1,5 @@
 import React from 'react';
+import './commentform.css';
 
 const IndividualComment = ({value}) => {
     console.log({value});
