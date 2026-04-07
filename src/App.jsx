@@ -7,6 +7,7 @@ import IndividualPostPage from './components/blog/IndividualPostPage'
 import { Route, Routes } from 'react-router'
 import ContactPage from './components/contact/ContactPage'
 import BlogPostsPage from './components/blog/BlogPostsPage'
+import './src/components/footer/footer.css'
 
 function App() {
   return(
