@@ -5,6 +5,7 @@ import Footer from '../footer/footer'
 import { useParams } from 'react-router'
 import BlogPostsPage from './BlogPostsPage'
 import axios from 'axios'
+import './blogpostspage.css'
 
 
 
