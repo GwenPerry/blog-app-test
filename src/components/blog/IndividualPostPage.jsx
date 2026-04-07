@@ -3,7 +3,7 @@ import Header from '../header/header'
 import BlogPost from '../blogpost/blogpost'
 import Footer from '../footer/footer'
 import { useParams } from 'react-router'
-import BlogPostsPage from './BlogPostsPage'
+import BlogPostsPage from './blogpostspage'
 import axios from 'axios'
 import './blogpostspage.css'
 
