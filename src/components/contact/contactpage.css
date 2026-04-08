@@ -41,6 +41,10 @@
     border: 2px var(--text-dark) solid;
 }
 
+
+.contactDiv {
+    display: block;
+}
 .contactDiv input {
     
     margin: 0.5rem;
