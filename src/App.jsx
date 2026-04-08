@@ -1,5 +1,7 @@
 import { useState } from 'react'
 import './App.css'
+import './components/footer/footer.css'
+import './components/header/header.css'
 import BlogPost from './components/blogpost/blogpost'
 import Header from './components/header/header'
 import Footer from './components/footer/footer'
