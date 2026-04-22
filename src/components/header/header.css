@@ -1,45 +1,71 @@
-:root{
-    --text-dark2: #1c1c1c;
-    --accent-yellow2: #ffd52e;
-    margin: 0;
+:root {
+	--text-dark2: #1c1c1c;
+	--accent-yellow2: #ffd52e;
+	margin: 0;
 }
 
-.header{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: var(--text-dark2);
-    margin: 0 auto;
-    padding: 0.4rem;
-    border: 0px black solid;
-    
-    
-    
-    
+.header {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: var(--text-dark2);
+	margin: 0 auto;
+	padding: 0.4rem;
+	border: 0px black solid;
 }
 
-.header h1{
-    padding-left: 30px;
-    padding-right: 30px;
-    font-size: xx-large;
-    color: var(--accent-yellow2);
-    
+.header h1 {
+	padding-left: 30px;
+	padding-right: 30px;
+	font-size: xx-large;
+	color: var(--accent-yellow2);
 }
 
-.header nav a{
-    padding: 20px;
-    margin: 5px;
-    font-size: x-large;
-    background-color: var(--accent-yellow2);
-    border: black solid 2px;
-    border-radius: 4px;
-    text-decoration: none;
-    color: var(--text-dark2);
+.header nav a {
+	padding: 20px;
+	margin: 5px;
+	font-size: x-large;
+	background-color: var(--accent-yellow2);
+	border: black solid 2px;
+	border-radius: 4px;
+	text-decoration: none;
+	color: var(--text-dark2);
 }
 
-.header nav a:hover{
-    text-decoration: underline;
-    border: var(--accent-yellow2) solid 2px;
-    background-color: black;
-    color: var(--accent-yellow2);
+.header nav a:hover {
+	text-decoration: underline;
+	border: var(--accent-yellow2) solid 2px;
+	background-color: black;
+	color: var(--accent-yellow2);
+}
+
+.logoutButton {
+	padding: 10px;
+	margin: 5px;
+	font-size: x-large;
+	background-color: var(--accent-yellow2);
+	border: black solid 2px;
+	border-radius: 4px;
+	text-decoration: none;
+	color: var(--text-dark2);
+	font-family: "Boogaloo", sans-serif;
+	font-size: smaller;
+}
+
+.logoutButton:hover {
+	text-decoration: underline;
+	border: var(--accent-yellow2) solid 2px;
+	background-color: black;
+	color: var(--accent-yellow2);
+}
+
+.loggedAsUser {
+	margin-left: auto;
+	margin-right: 20px;
+	display: flex;
+	flex-direction: row;
+}
+
+.navBar {
+	margin-right: auto;
 }

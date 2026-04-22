@@ -1,0 +1,173 @@
+:root {
+	--clr-dark: #2b2b2b;
+}
+
+.homepageInternals {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	height: 90vh;
+}
+
+.homepageWelcome {
+	max-width: 400px;
+	height: 420px;
+	background-color: var(--bg-light);
+	border: black solid 3px;
+	margin: 20px;
+	padding: 20px;
+
+	border-radius: 2px;
+}
+
+.homepageWelcome a:link {
+	color: #c98d00;
+}
+
+.homepageWelcome a:visited {
+	color: #a35d27;
+}
+
+.homepageWelcome h3,
+h4 {
+	color: var(--text-dark);
+}
+
+.homepageWelcome h3 {
+	font-size: xx-large;
+}
+
+.homepageWelcome h4 {
+	font-size: x-large;
+}
+
+.homepageWelcome p {
+	color: var(--less-dark);
+	background-color: white;
+	padding: 8px;
+	border-radius: 2px;
+	font-size: larger;
+}
+
+.explore {
+	display: flex;
+	align-items: center;
+}
+
+.homepageWelcome button {
+	background-color: var(--text-dark);
+	border: var(--text-dark) 2px solid;
+	border-radius: 2px;
+	font-family: "boogaloo", sans-serif;
+	font-size: 22px;
+	height: 50px;
+	width: 100px;
+	color: var(--accent-yellow);
+
+	margin-left: auto;
+}
+
+.homepageWelcome button:hover {
+	background: var(--accent-yellow);
+	color: var(--text-dark);
+	font-weight: 500;
+	border: 2px var(--text-dark) solid;
+}
+
+.loginForm {
+	display: flex;
+	flex-direction: column;
+}
+
+.loginForm p:not(.mustLog) {
+	padding: 0;
+	margin: 0;
+}
+
+.loginForm input {
+	display: block;
+	font-family: "Boogaloo", sans-serif;
+	font-size: large;
+	padding: 5px 0 5px 5px;
+	width: 98%;
+	margin: 0;
+}
+
+.loginForm button {
+	display: block;
+	margin-top: 65px;
+	margin-left: auto;
+
+	background-color: var(--text-dark);
+	border: var(--text-dark) 2px solid;
+	color: var(--accent-yellow);
+	border-radius: 2px;
+	font-family: "boogaloo", sans-serif;
+	font-size: 28px;
+	height: 50px;
+	width: 100px;
+}
+
+.loginForm button:hover {
+	text-decoration: none;
+	background-color: var(--accent-yellow);
+	border: var(--text-dark) 2px solid;
+	color: var(--text-dark);
+}
+
+.loginDiv {
+	max-width: 400px;
+	min-width: 300px;
+	height: 420px;
+	background-color: var(--bg-light);
+	border: black solid 3px;
+	margin: 20px;
+	padding: 20px;
+
+	border-radius: 2px;
+}
+
+.loginDiv h3 {
+	font-size: xx-large;
+}
+
+.mustLog {
+	color: var(--not-dark);
+	padding: 8px;
+	margin: 0;
+}
+
+.loginDiv p:not(.mustLog) {
+	font-size: larger;
+	padding: 5px 0 5px 0;
+	color: var(--less-dark);
+}
+
+.loginInputs {
+	background-color: white;
+	padding: 15px;
+	border-radius: 3px;
+}
+
+.loginAs {
+	padding: 0 5px 0 5px;
+	font-size: large;
+}
+
+.loginAs:not(.loggedUser) {
+	color: var(--not-dark);
+}
+
+.loggedUser {
+	color: var(--accent-yellow);
+	font-size: larger;
+}
+
+@media (min-width: 800px) {
+	.homepageInternals {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		justify-content: center;
+	}
+}
